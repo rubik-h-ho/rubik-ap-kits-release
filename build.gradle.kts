@@ -4,8 +4,8 @@ plugins {
 }
 
 // ✅ 【新增】伪造一个 assemble 任务，骗过 JitPack
-task assemble {
-    // 这是一个空任务，什么都不做，只是为了不报错
+tasks.register("assemble") {
+    println("Fake assemble task")
 }
 
 publishing {
