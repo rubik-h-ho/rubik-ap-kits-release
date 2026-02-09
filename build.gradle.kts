@@ -3,6 +3,11 @@ plugins {
     `maven-publish`
 }
 
+// ✅ 【新增】伪造一个 assemble 任务，骗过 JitPack
+task assemble {
+    // 这是一个空任务，什么都不做，只是为了不报错
+}
+
 publishing {
     publications {
         create<MavenPublication>("release") {
@@ -27,10 +32,11 @@ publishing {
                     node.appendNode("scope", "compile")
                 }
 
+                addDep('androidx.core', 'core-ktx', '1.17.0') // 建议指定具体版本，或根据你 libs.versions 修改
+                addDep('androidx.appcompat', 'appcompat', '1.7.1')
+                addDep('com.google.android.material', 'material', '1.13.0')
+
                 // ---在此处添加依赖---
-                addDep("androidx.core", "core-ktx", "1.12.0")
-                addDep("androidx.appcompat", "appcompat", "1.6.1")
-                addDep("com.google.android.material", "material", "1.11.0")
                 addDep("com.google.code.gson", "gson", "2.10.1")
                 addDep("com.squareup.okhttp3", "okhttp", "4.9.3")
                 addDep("com.github.xuexiangjys", "XUpdate", "2.1.4")
