@@ -14,7 +14,8 @@ publishing {
             // 设置坐标
             groupId = "com.gitee.rubik-release"
             artifactId = "rubik-ap-kits-release"
-            version = "1.0.0"
+            version = project.version.toString()
+
 
             // 指定 AAR 文件 (Kotlin 中必须用 file() 包裹)
             artifact(file("RubikApKits-Release.aar"))
