@@ -6,7 +6,7 @@
 
 # 允许上传你指定的核心文件
 !RubikApKits-release-*.aar
-!settings.gradle
+!settings.gradle*
 
 # 允许 build.gradle (不管是 .gradle 还是 .kts 后缀都能传，防止你改名后被忽略)
 !build.gradle
