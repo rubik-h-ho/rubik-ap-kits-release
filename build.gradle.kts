@@ -4,10 +4,9 @@ plugins {
 }
 
 // ✅ 【新增】伪造一个 assemble 任务，骗过 JitPack
-tasks.register("assemble") {
-    println("Fake assemble task")
+task assemble {
+    // 这是一个空任务，什么都不做，只是为了不报错
 }
-
 
 publishing {
     publications {
@@ -18,7 +17,7 @@ publishing {
             version = "1.0.0"
 
             // 指定 AAR 文件 (Kotlin 中必须用 file() 包裹)
-            artifact(file("RubikApKits-release.aar"))
+            artifact(file("RubikApKits-Release.aar"))
 
             // 手动补全依赖信息
             pom.withXml {
