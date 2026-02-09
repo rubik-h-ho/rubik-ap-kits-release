@@ -17,7 +17,7 @@ publishing {
             version = project.version.toString()
 
             // 指定 AAR 文件 (Kotlin 中必须用 file() 包裹)
-            artifact(file("RubikApKits-Release-${project.version}.aar"))
+            artifact(file("rubik-ap-kits-release-${project.version}.aar"))
 
             // 手动补全依赖信息
             pom.withXml {

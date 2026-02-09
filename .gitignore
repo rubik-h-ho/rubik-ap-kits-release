@@ -11,3 +11,4 @@
 # 允许 build.gradle (不管是 .gradle 还是 .kts 后缀都能传，防止你改名后被忽略)
 !build.gradle
 !build.gradle.kts
+!LICENSE
