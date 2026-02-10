@@ -12,7 +12,7 @@ publishing {
     publications {
         create<MavenPublication>("release") {
             // 设置坐标
-            groupId = "com.gitee.rubik-release"
+            groupId = "com.github.rubik-release"
             artifactId = "rubik-ap-kits-release"
             version = project.version.toString()
 
@@ -31,10 +31,6 @@ publishing {
                     node.appendNode("version", version)
                     node.appendNode("scope", "compile")
                 }
-
-                addDep("androidx.core", "core-ktx", "1.17.0") // 建议指定具体版本，或根据你 libs.versions 修改
-                addDep("androidx.appcompat", "appcompat", "1.7.1")
-                addDep("com.google.android.material", "material", "1.13.0")
 
                 // ---在此处添加依赖---
                 addDep("com.google.code.gson", "gson", "2.10.1")
